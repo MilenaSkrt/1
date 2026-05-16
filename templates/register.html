@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Регистрация{% endblock %}
+{% block content %}
+<div class="content-sidebar" style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+    <div style="background: white; border-radius: 20px; padding: 40px; width: 100%; max-width: 500px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <div style="font-size: 48px; margin-bottom: 10px;">📝</div>
+            <h2 style="color: #667eea;">Регистрация</h2>
+            <p style="color: #666;">Создайте новый аккаунт</p>
+        </div>
+
+        <form action="/register" method="post">
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 8px; color: #333; font-weight: 500;">👤 Имя пользователя</label>
+                <input type="text" name="username" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 8px; color: #333; font-weight: 500;">📧 Email</label>
+                <input type="email" name="email" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; margin-bottom: 8px; color: #333; font-weight: 500;">🔒 Пароль</label>
+                <input type="password" name="password" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; margin-bottom: 8px; color: #333; font-weight: 500;">🔄 Подтверждение пароля</label>
+                <input type="password" name="confirm_password" required style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px;">
+            </div>
+
+            <button type="submit" style="width: 100%; background: linear-gradient(135deg, #28a745, #20c997); color: white; padding: 12px; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer;">
+                Зарегистрироваться
+            </button>
+        </form>
+
+        <div style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid #eee;">
+            <p style="color: #666;">Уже есть аккаунт? <a href="/login_page" style="color: #667eea; text-decoration: none;">Войти</a></p>
+        </div>
+
+        <div style="margin-top: 20px; background: #f5f5f7; padding: 15px; border-radius: 8px;">
+            <p style="color: #888; font-size: 12px; margin: 0;">✅ После регистрации вы сможете получить доступ ко всем возможностям платформы</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
